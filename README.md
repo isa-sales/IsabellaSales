@@ -22,6 +22,7 @@ Azure · AWS · GCP
 🎓 BSc in Information Systems (in progress)  
 🌎 Based in Brazil  
 🌈 she/her
+
  <img src="https://skillicons.dev/icons?i=python,postgres,azure,aws,gcp,git,github,powerbi" />
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/
 isabellasales-)
